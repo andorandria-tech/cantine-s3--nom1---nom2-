@@ -4,11 +4,12 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A | Randriamampiadanirina Ando Nantenaina | ETU5033 | andorandria-tech |
+| Étudiant B | RAVELOJAONA Narovana Andrandraina Francio | ETU5110 | narovanatwain123-design |
+
 
 Adresse du dépôt public : 
-
+https://github.com/andorandria-tech/cantine-s3--nom1---nom2-.git
 ---
 
 ## Aide-mémoire
@@ -88,9 +89,11 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
-2. 
-3. 
+### Niveau 1
+
+1. Les contrôles du navigateur (`type="number"`, `type="date"`) peuvent être contournés très facilement (via l'inspecteur du navigateur ou en envoyant une requête HTTP directe avec `curl`). Il est donc indispensable de valider toutes les données côté serveur en PHP pour garantir la sécurité et l'intégrité de la base de données.
+2. Cette règle est appliquée dans la requête SQL de vérification de disponibilité (R4) avec la condition `WHERE statut = 'confirmee'`. Si on l'oubliait, les couverts des réservations annulées resteraient comptés dans le total quotidien, et Mme Hanta verrait des refus « R4 » injustifiés alors que des places sont disponibles.
+3. Vérifier les règles dans un ordre fixe permet de contrôler d'abord le format et la validité des saisies (R1, R2) avant d'effectuer des calculs de délai (R3) ou des requêtes en base (R4), tout en garantissant un comportement prévisible. Par exemple, si on saisit `0` couvert (viole R1) pour un début le jour même `2026-03-02` (viole R3), c'est l'erreur **R1** qui s'affiche car R1 est vérifiée en premier.
 
 ### Niveau 2
 
