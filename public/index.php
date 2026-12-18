@@ -191,4 +191,14 @@ Flight::route('POST /reserver', function () {
     );
 });
 
+// T6 : Annulation d'une réservation avec remboursement (R8)
+Flight::route('POST /annuler/@id', function (string $id) {
+    $pdo = Database::connexion();
+    $data = Flight::request()->data->getData();
+    $dateJour = trim((string) ($data['date_jour'] ?? '2026-03-02'));
+
+    [$type, $message] = \App\Annulation::annuler($pdo, $id, $dateJour);
+    afficherAccueil($pdo, $message, $type, [], $dateJour);
+});
+
 Flight::start();
